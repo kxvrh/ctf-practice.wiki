@@ -4,6 +4,8 @@
 
 收集了ctf刷题过程中web的解题思路
 
+***
+
 ### Fileinclude
 
 https://adworld.xctf.org.cn/challenges/details?hash=4c0925be-17ac-11ed-9827-fa163e4fa633&task_category_id=3
@@ -25,6 +27,8 @@ PD9waHANCiRmbGFnPSJjeWJlcnBlYWNlezVlNTZlYjQzOWU5ZGUzNTVkMTA4ZmNkNDg2YjIwNTk0fSI7
 
 解码得flag=cyberpeace{5e56eb439e9de355d108fcd486b20594}
 
+***
+
 ### Inget
 
 https://adworld.xctf.org.cn/challenges/details?hash=c178eac4-1625-11ed-abf3-fa163e4fa609
@@ -34,6 +38,8 @@ https://adworld.xctf.org.cn/challenges/details?hash=c178eac4-1625-11ed-abf3-fa16
 Payload: /?id=1’or 1=1--+
  
 得到flag：cyberpeace{4ebf9614af1fc576d131491838540aa1}
+
+***
 
 ### Supersqli
 
@@ -132,5 +138,7 @@ _该语句是一行一行浏览一个表中的数据 **/_
 ‘;handler \`1919810931114514\` open; handler \`1919810931114514\` read first;#
 
 得到flag：flag{c168d583ed0d4d7196967b28cbd0b5e9}
+
+***
 
 
